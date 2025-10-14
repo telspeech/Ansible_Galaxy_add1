@@ -1,0 +1,7 @@
+---
+- name: An Ansible role to install and configure postgresql
+hosts: all
+become: true
+roles:
+- /home/korotkov/.ansible/roles/nephelaiio.postgresql
+...
