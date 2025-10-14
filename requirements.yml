@@ -1,0 +1,4 @@
+---
+- name: nephelaiio.postgresql
+  src: https://github.com/telspeech/Ansible_Galaxy
+  version: master

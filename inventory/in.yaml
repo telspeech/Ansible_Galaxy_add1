@@ -3,3 +3,14 @@ all:
     vm-terraform:
       ansible_host: 51.250.31.190
       ansible_user: korotkov
+      ansible_ssh_private_key_file: ~/.ssh/id_rsa
+  vars:
+    postgresql_version: 13
+    postgresql_password: "rolepassnephelaiio"
+    postgresql_databases:
+      - name: mydbtest
+        owner: postgres
+    postgresql_users:
+      - name: korotkov
+        password: "korotkov1pass"
+        databases: mydbtest
